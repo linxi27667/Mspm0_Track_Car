@@ -1,4 +1,6 @@
-﻿# Mspm0_Track_Car
+# Mspm0_Track_Car
+
+[![MCU](https://img.shields.io/badge/TI-MSPM0G3507-CC0000.svg)](#) [![Control](https://img.shields.io/badge/Control-5ms_Dual--Loop_PID_%2B_WiFi_Tuner-007ACC.svg)](#)
 
 MSPM0G3507 循迹车完整工程：固件（灰度/编码器/MPU/ESP01S）+ 主机调参端（host TCP/Web）。
 
