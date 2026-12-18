@@ -19,8 +19,8 @@
 /* ============================================================
  * 1. WiFi 热点（现场修改）
  * ============================================================ */
-#define ESP01S_WIFI_SSID            "Ll"
-#define ESP01S_WIFI_PASS            "ljc12345"
+#define ESP01S_WIFI_SSID            "YOUR_WIFI_SSID"
+#define ESP01S_WIFI_PASS            "YOUR_WIFI_PASSWORD"
 
 /* UART1 PA8/PA9 has two exclusive roles:
  *   APP_ESP01S_ENABLE=0: external USB-TTL diagnostic console at 115200 8N1.

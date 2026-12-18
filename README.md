@@ -35,3 +35,8 @@ flowchart LR
 ## 远程
 
 origin → https://github.com/linxi27667/Mspm0_Track_Car.git
+
+## 许可证
+
+本项目采用 [MIT License](LICENSE) 开源。
+
