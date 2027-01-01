@@ -33,6 +33,8 @@ PC 端上位机，对接 MSPM0 循迹小车固件（ESP-01S WiFi 透传），实
 | `static/app.js` | 前端逻辑（SocketIO 客户端 + 数据更新 + 参数收发） |
 | `static/style.css` | 深色主题样式 |
 | `simulator.py` | 小车端模拟器（无实车验证用，100Hz 压力遥测 + 接收参数/指令） |
+| `closedloop_sim.py` | 零依赖 2D 闭环动力学仿真器、5 ms 控制/安全闸门校验与 PID 批量扫参评估 CLI |
+| `closedloop_report.py` | 零 CDN 离线 HTML+SVG 轨迹复盘、误差/轮速曲线与故障注入报告渲染器 |
 | `requirements.txt` | Python 依赖 |
 
 ## 快速开始
@@ -55,6 +57,15 @@ python simulator.py
 ```
 
 浏览器打开 http://localhost:5000 即可看到实时波形。
+
+### 2.5 离线 2D 闭环仿真与 PID 批量调参报告（零依赖，10 秒现场演示）
+
+无需安装 Flask/SocketIO 或连接实车，直接运行纯标准库 2D 闭环仿真（5 ms 控制节拍、12 路灰度 10 ms 帧率、直线加速 / 连续 S 弯 / 十字交叉 / 90° 直角弯 / 短时丢线 + 压降扰动 + 5 项安全故障注入）：
+
+```powershell
+# 仓库根目录执行，一键生成零 CDN 离线 HTML+SVG 复盘报告
+python host/closedloop_sim.py --html-out closedloop_report.html --json-out closedloop_metrics.json
+```
 
 ### 3. 实车联调
 
