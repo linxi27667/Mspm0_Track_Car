@@ -1,13 +1,13 @@
 {
     "C_Cpp.intelliSenseEngine": "tagParse",
-    "stm32-for-vscode.openOCDPath": "c:\\Users\\30817\\AppData\\Roaming\\Trae\\User\\globalStorage\\bmd.stm32-for-vscode\\@xpack-dev-tools\\openocd\\0.12.0-7.1\\.content\\bin\\openocd.EXE",
-    "stm32-for-vscode.makePath": "c:\\Users\\30817\\AppData\\Roaming\\Trae\\User\\globalStorage\\bmd.stm32-for-vscode\\@xpack-dev-tools\\windows-build-tools\\4.4.1-3.1\\.content\\bin\\make.EXE",
-    "idf.espIdfPathWin": "e:\\MCU\\esp32\\v5.2.6\\esp-idf",
-    "idf.toolsPathWin": "e:\\MCU\\esp32\\.espressif",
-    "idf.pythonInstallPath": "e:\\MCU\\esp32\\.espressif\\tools\\idf-python\\3.11.2\\python.exe",
-    "cortex-debug.armToolchainPath": "c:\\Users\\30817\\AppData\\Roaming\\Trae CN\\User\\globalStorage\\bmd.stm32-for-vscode\\@xpack-dev-tools\\arm-none-eabi-gcc\\14.2.1-1.1.1\\.content\\bin",
-    "cortex-debug.openocdPath": "c:\\Users\\30817\\AppData\\Roaming\\Trae\\User\\globalStorage\\bmd.stm32-for-vscode\\@xpack-dev-tools\\openocd\\0.12.0-7.1\\.content\\bin\\openocd.EXE",
-    "idf.currentSetup": "e:\\MCU\\esp32\\v5.2.6\\esp-idf",
+    "stm32-for-vscode.openOCDPath": "openocd",
+    "stm32-for-vscode.makePath": "make",
+    "idf.espIdfPathWin": "${env:IDF_PATH}",
+    "idf.toolsPathWin": "${env:IDF_TOOLS_PATH}",
+    "idf.pythonInstallPath": "python",
+    "cortex-debug.armToolchainPath": "${env:ARM_GCC_PATH}",
+    "cortex-debug.openocdPath": "openocd",
+    "idf.currentSetup": "${env:IDF_PATH}",
     "cmake.cmakePath": "cube-cmake",
     "cmake.configureArgs": [
         "-DCMAKE_COMMAND=cube-cmake"

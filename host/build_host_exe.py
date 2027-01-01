@@ -7,7 +7,7 @@ from pathlib import Path
 
 def main():
     project_root = Path(__file__).resolve().parent
-    root_dist = project_root.parent.parent  # E:\MCU\MSPM0\Contest
+    root_dist = project_root.parent.parent  # <workspace-root>
     exe_name = "host_app"
     dist_dir = root_dist
     build_tmp = project_root / ".host_build_tmp"

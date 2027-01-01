@@ -19,9 +19,9 @@
 /* ESP-01S AT/TCP、网页调参和遥测总开关：0 时 UART1 进入本地诊断模式。 */
 #define APP_ESP01S_ENABLE                 1
 
-/* ESP-01S 现场网络与上位机 TCP 端点。 */
-#define ESP01S_WIFI_SSID                  "Ll"
-#define ESP01S_WIFI_PASS                  "ljc12345"
+/* ESP-01S 现场网络与上位机 TCP 端点（请按现场热点修改）。 */
+#define ESP01S_WIFI_SSID                  "YOUR_WIFI_SSID"
+#define ESP01S_WIFI_PASS                  "YOUR_WIFI_PASSWORD"
 #define ESP01S_SERVER_IP                  "192.168.137.1"
 #define ESP01S_SERVER_PORT                8888
 

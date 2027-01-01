@@ -63,3 +63,8 @@ docs/pinout_mapping.md
 /logs/
 /docs/鱼眼循迹模块.zip
 /docs/鱼眼循迹模块/
+
+# Accidental backup, RTT flag typo, and local IDE settings
+*.bak
+-RTTUpBuffer
+keil/.claude/
